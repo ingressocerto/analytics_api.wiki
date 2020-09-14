@@ -3,8 +3,7 @@
 
 #### REQUSIÇÃO (POST)
 
-```
-#!php
+```php
 <?php
 
 // REGISTER TICKET AS READ
@@ -31,12 +30,11 @@ print_r($reponse);
 
 #### RETORNO (POST)
 
-````
-#!json
+```json
 {
     "status": true,
     "response": {
         "message": "Conferência registrada!"
     }
 }
-````
+```
