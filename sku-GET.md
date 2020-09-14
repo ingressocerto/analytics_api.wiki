@@ -3,8 +3,7 @@
 
 #### REQUISIÇÃO (GET)
 
-```
-#!php
+```php
 <?php
 
 // LIST SKU'S
@@ -29,8 +28,7 @@ print_r($reponse);
 
 #### RETORNO (GET)
 
-````
-#!json
+````json
 {
   "status": true,
   "response": {
