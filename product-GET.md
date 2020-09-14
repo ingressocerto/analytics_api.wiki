@@ -2,8 +2,7 @@
 # **PRODUCT (Eventos)**
 
 #### REQUSIÇÃO (GET)
-```
-#!php
+```php
 <?php
 
 // LIST PRODUCTS
@@ -28,8 +27,7 @@ print_r($reponse);
 
 #### RETORNO (GET)
 
-````
-#!json
+````json
 {
   "status": true,
   "response": {
