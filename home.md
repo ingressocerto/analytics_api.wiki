@@ -24,8 +24,6 @@ curl_setopt($curl, CURLOPT_HTTPAUTH, CURLAUTH_BASIC);
 ?>
 ```
 
-*****
-
 ## **API'S DISPONÍVEIS** 
 
 [API Product](product)
