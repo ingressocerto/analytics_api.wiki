@@ -13,8 +13,7 @@ As requisições para API devem ser feitas passando usuário e senha usando "bas
 
 #### EXEMPLO
 
-```
-#!php
+```php
 <?php
 
 $curl = curl_init('http://{base_url}/{api_name}');
