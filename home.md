@@ -28,8 +28,8 @@ curl_setopt($curl, CURLOPT_HTTPAUTH, CURLAUTH_BASIC);
 
 ## **API'S DISPONÍVEIS** 
 
-[API Product](product) (Atualizado em 08/03/2017)
+[API Product](product)
 
-[API Sku](sku) (Atualizado em 08/03/2017)
+[API Sku](sku)
 
-[API Ticket](ticket) (Atualizado em 19/06/2017)
+[API Ticket](ticket)
