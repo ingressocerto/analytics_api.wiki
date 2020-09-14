@@ -3,8 +3,7 @@
 
 #### REQUISIÇÃO (GET)
 
-```
-#!php
+```php
 <?php
 
 // GET TICKET
@@ -32,8 +31,7 @@ print_r($reponse);
 
 #### RETORNO (GET)
 
-````
-#!json
+```json
 {
     "status": true,
     "response": {
@@ -122,4 +120,4 @@ print_r($reponse);
         }
     }
 }
-````
+```
