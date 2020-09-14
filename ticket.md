@@ -26,7 +26,7 @@ sort      | string  | asc        | (opcional) Tipo de ordenação, 'asc' (ascend
 
 Método                                          | Descrição
 ----------------------------------------------- | ---------
-[GET](IngressoCerto-Analytics-API-Ticket-Get)   | Retorna a lista de registros
-[POST](IngressoCerto-Analytics-API-Ticket-Post) | Registra a conferência do ingresso
+[GET](ticket-GET)   | Retorna a lista de registros
+[POST](ticket-POST) | Registra a conferência do ingresso
 
 *Clique no método para ver o exemplo.*
