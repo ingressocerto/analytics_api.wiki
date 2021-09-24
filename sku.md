@@ -1,5 +1,5 @@
-##### **INGRESSO CERTO**
-# **SKU (Tipos de Ingresso)**
+**INGRESSO CERTO**
+# SKU (Tipos de Ingresso)
 
 Lista os tipos de ingresso do evento informado.
 
@@ -7,7 +7,7 @@ Lista os tipos de ingresso do evento informado.
 http://{base_url}/sku
 ```
 
-#### PARÂMETROS
+**PARÂMETROS**
 
 Parâmetro | Tipo   | Padrão     | Descrição
 ----------|--------|------------|-----------
@@ -20,7 +20,7 @@ limit     | int    | 10         | (opcional) Quantidade de registros listados po
 order     | string | title      | (opcional) Atributo utilizado para ordenação dos resultados, 'title', 'price'
 sort      | string | asc        | (opcional) Tipo de ordenação, 'asc' (ascendente), 'desc' (descendente)
 
-#### REQUISIÇÃO HTTP
+**REQUISIÇÃO HTTP**
 
 Método                                     | Descrição
 ------------------------------------------ | ---------
