@@ -1,7 +1,7 @@
 **INGRESSO CERTO**
 # SKU (Tipos de Ingresso)
 
-#### REQUISIÇÃO (GET)
+#### REQUEST (GET)
 
 ```php
 <?php
@@ -26,7 +26,7 @@ print_r($reponse);
 ?>
 ```
 
-#### RETORNO (GET)
+#### RESPONSE (GET)
 
 ````json
 {
