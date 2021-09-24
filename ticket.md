@@ -1,5 +1,5 @@
-##### **INGRESSO CERTO**
-# **TICKET (Ingresso)**
+**INGRESSO CERTO**
+# TICKET (Ingresso)
 
 Permite a consulta de dados ou o registro da conferência do ingresso informado.
 
@@ -7,7 +7,7 @@ Permite a consulta de dados ou o registro da conferência do ingresso informado.
 http://{base_url}/ticket
 ```
 
-#### PARÂMETROS
+**PARÂMETROS**
 
 Parâmetro | Tipo    | Padrão     | Descrição
 ----------|---------|------------|-----------
@@ -22,7 +22,7 @@ limit     | int     | 10         | (opcional) Quantidade de registros listados p
 order     | string  | id         | (opcional) Atributo utilizado para ordenação dos resultados, 'id'
 sort      | string  | asc        | (opcional) Tipo de ordenação, 'asc' (ascendente), 'desc' (descendente)
 
-#### REQUISIÇÃO HTTP
+**REQUISIÇÃO HTTP**
 
 Método                                          | Descrição
 ----------------------------------------------- | ---------
