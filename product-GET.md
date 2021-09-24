@@ -1,7 +1,7 @@
-##### **INGRESSO CERTO**
-# **PRODUCT (Eventos)**
+**INGRESSO CERTO**
+# PRODUCT (Eventos)
 
-#### REQUSIÇÃO (GET)
+**REQUSIÇÃO (GET)**
 ```php
 <?php
 
@@ -25,7 +25,7 @@ print_r($reponse);
 ?>
 ```
 
-#### RETORNO (GET)
+**RETORNO (GET)**
 
 ````json
 {
