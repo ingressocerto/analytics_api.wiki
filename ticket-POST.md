@@ -1,7 +1,7 @@
 **INGRESSO CERTO**
 # TICKET (Ingresso)
 
-#### REQUISIÇÃO (POST)
+## REQUISIÇÃO (POST)
 
 ```php
 <?php
@@ -28,7 +28,7 @@ print_r($reponse);
 ?>
 ```
 
-#### RETORNO (POST)
+## RETORNO (POST)
 
 ```json
 {
