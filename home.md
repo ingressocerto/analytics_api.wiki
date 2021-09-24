@@ -13,7 +13,7 @@ Para começar a usar a API de integração do Ingresso Certo Analytics, é neces
 
 As requisições devem ser feitas usando "basic authentication", ou passando o parâmetro "token" via GET ou POST.
 
-#### BASIC AUTH EXAMPLE
+#### BASIC AUTH
 
 ```php
 <?php
@@ -26,7 +26,7 @@ curl_setopt($curl, CURLOPT_HTTPAUTH, CURLAUTH_BASIC);
 ?>
 ```
 
-#### TOKEN EXAMPLE
+#### TOKEN
 
 ```php
 <?php
