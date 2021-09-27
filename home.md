@@ -18,7 +18,7 @@ As requisições devem ser feitas usando "basic authentication", ou passando o p
 ```php
 <?php
 
-$curl = curl_init('http://{base_url}/{api_name}');
+$curl = curl_init('http://{base_url}/{endpoint}');
 
 curl_setopt($curl, CURLOPT_USERPWD, 'username:password');
 curl_setopt($curl, CURLOPT_HTTPAUTH, CURLAUTH_BASIC);
@@ -31,7 +31,7 @@ curl_setopt($curl, CURLOPT_HTTPAUTH, CURLAUTH_BASIC);
 ```php
 <?php
 
-$curl = curl_init('http://{base_url}/{api_name}?token={access_token}');
+$curl = curl_init('http://{base_url}/{endpoint}?token={access_token}');
 
 ?>
 ```
