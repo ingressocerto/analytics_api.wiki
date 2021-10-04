@@ -1,7 +1,7 @@
 **INGRESSO CERTO**
 # TICKET (Ingresso)
 
-#### REQUEST (GET)
+## REQUEST (GET)
 
 ```php
 <?php
@@ -29,7 +29,7 @@ print_r($reponse);
 ?>
 ```
 
-#### RESPONSE (GET)
+## RESPONSE (GET)
 
 ```json
 {
