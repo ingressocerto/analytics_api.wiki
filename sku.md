@@ -7,7 +7,7 @@ Lista os tipos de ingresso do evento informado.
 http://{base_url}/sku
 ```
 
-#### PARAMS
+## PARAMS
 
 Parâmetro | Tipo   | Padrão     | Descrição
 ----------|--------|------------|-----------
@@ -20,7 +20,7 @@ limit     | int    | 10         | (opcional) Quantidade de registros listados po
 order     | string | title      | (opcional) Atributo utilizado para ordenação dos resultados, 'title', 'price'
 sort      | string | asc        | (opcional) Tipo de ordenação, 'asc' (ascendente), 'desc' (descendente)
 
-#### METHODS
+## METHODS
 
 Método                                     | Descrição
 ------------------------------------------ | ---------
