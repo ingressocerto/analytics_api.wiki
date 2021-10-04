@@ -7,7 +7,7 @@ Lista os produtos associados ao usuário informado na autenticação.
 http://{base_url}/product
 ```
 
-#### PARAMS
+## PARAMS
 
 Parâmetro  | Tipo   | Padrão     | Descrição
 -----------|--------|------------|-----------
@@ -20,7 +20,7 @@ limit      | int    | 10         | (opcional) Quantidade de registros listados p
 order      | string | title      | (opcional) Atributo utilizado para ordenação dos resultados, 'id', 'title', 'event_date'
 sort       | string | asc        | (opcional) Tipo de ordenação, 'asc' (ascendente), 'desc' (descendente)
 
-#### METHODS
+## METHODS
 
 Método                                         | Descrição
 ---------------------------------------------- | ---------
